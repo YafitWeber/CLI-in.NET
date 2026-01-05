@@ -3,3 +3,5 @@ obj/
 nupkg/
 *.user
 .vs/
+file.txt/
+MyResponse.rsp/
