@@ -1,4 +1,4 @@
-                                                                                                                                                                                                # CLI Code Bundler Tool 
+ # CLI Code Bundler Tool 
 
 כלי שורת פקודה (CLI) עוצמתי שנכתב ב-#C המאפשר לאחד קבצי קוד ממקורות שונים לקובץ טקסט אחד, מותאם במיוחד להעלאת קוד למודלי שפה (LLMs).
 
@@ -12,5 +12,5 @@
 כדי להתקין את הכלי ולהשתמש בו מכל מקום במחשב:
 1. בצעו Build לפרויקט.
 2. הריצו בטרמינל:
-                                                                                                                                                                                                                ```bash
-                                                                                                                                                             dotnet tool install --global --add-source ./nupkg bundle-it
+     ```bash
+   dotnet tool install --global --add-source ./nupkg bundle-it
